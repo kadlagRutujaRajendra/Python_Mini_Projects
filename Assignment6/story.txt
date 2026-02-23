@@ -1,0 +1,3 @@
+In the <adjective>
+Suddenly, a <character> appeared. 'I will help you find your <object>', they said.'
+Together, they journeyed through <terrain> and faced the <weather_condition>.
